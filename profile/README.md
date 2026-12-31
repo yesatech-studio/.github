@@ -23,9 +23,9 @@ Building practical SaaS, native apps, and developer tools for real-world operati
 
 ### Open Source & Public Releases
 
+- **[`handoff-spec`](https://github.com/yesatech-studio/handoff-spec)** — Open specification and zero-dependency validator for compressed AI-to-AI `handoff.md` files (MIT).
 - **[`leiter-releases`](https://github.com/sayh09/leiter-releases)** — Public installers, changelogs, and release notes for Leiter Desktop.
 - **Coming soon:**
-  - `handoff-spec` — Open specification and validator for compressed AI-to-AI handoff files.
   - `dvi-vehicle-map` — Lightweight interactive 21-zone SVG vehicle inspection component (MIT).
   - `supabase-rls-audit` — Read-only SQL checklist to catch exposed tables and unsafe grants in Supabase.
 
